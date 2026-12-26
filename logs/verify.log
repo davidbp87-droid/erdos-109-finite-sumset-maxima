@@ -1,0 +1,32 @@
+brute k=2 N=4 F=3 maximisers=3 OK
+brute k=2 N=5 F=4 maximisers=2 OK
+brute k=2 N=6 F=4 maximisers=6 OK
+brute k=2 N=7 F=4 maximisers=14 OK
+brute k=2 N=8 F=5 maximisers=2 OK
+brute k=2 N=9 F=5 maximisers=10 OK
+brute k=2 N=10 F=5 maximisers=26 OK
+brute k=2 N=11 F=5 maximisers=60 OK
+brute k=2 N=12 F=5 maximisers=110 OK
+brute k=2 N=13 F=6 maximisers=4 OK
+brute k=2 N=14 F=6 maximisers=22 OK
+brute k=2 N=15 F=6 maximisers=68 OK
+brute k=2 N=16 F=6 maximisers=156 OK
+brute k=2 N=17 F=6 maximisers=320 OK
+brute k=2 N=18 F=6 maximisers=584 OK
+brute k=3 N=4 F=4 maximisers=1 OK
+brute k=3 N=5 F=5 maximisers=1 OK
+brute k=3 N=6 F=5 maximisers=5 OK
+brute k=3 N=7 F=6 maximisers=4 OK
+brute k=3 N=8 F=7 maximisers=3 OK
+brute k=3 N=9 F=7 maximisers=19 OK
+brute k=3 N=10 F=8 maximisers=2 OK
+brute k=3 N=11 F=8 maximisers=28 OK
+brute k=3 N=12 F=9 maximisers=4 OK
+brute k=3 N=13 F=9 maximisers=46 OK
+brute k=3 N=14 F=9 maximisers=236 OK
+brute k=3 N=15 F=10 maximisers=24 OK
+brute k=3 N=16 F=10 maximisers=206 OK
+brute k=3 N=17 F=11 maximisers=8 OK
+brute k=3 N=18 F=11 maximisers=94 OK
+negative controls OK (full set contains a config; tampered value rejected)
+ALL CHECKS PASS
