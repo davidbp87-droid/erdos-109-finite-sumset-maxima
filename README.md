@@ -40,3 +40,14 @@ Negative searches are not a priority proof; the finite table may well be
 known or derivable elsewhere.
 
 Reproduce: `./run.sh` (compiles C, reruns table, runs Python verifier).
+
+## Reviewer note (Erdős Problem a Day review, 2026-12-27, submission drh8hw: VERIFIED)
+
+The reviewer notes F₂(N) = 1 + the maximum Sidon set size in N−1
+consecutive integers (proof in the review), so the k = 2 table follows
+from known optimal Golomb rulers (OEIS A003022) and reaches much
+further; the k = 3 column is the part to extend, and the reviewer
+obtained F₃(N) = 13, 13, 13, 14 for N = 23..26. The Golomb-ruler
+relation and the N = 23..26 values are the reviewer's (2026-12-27),
+cited here, not claimed as computed in this package. Still
+finite/partial, no prize.
